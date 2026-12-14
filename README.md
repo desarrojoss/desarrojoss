@@ -18,11 +18,19 @@ Construyo web, móvil (Flutter) y backend, y llevo sistemas a producción de pun
 
 ## Proyectos propios
 
-[**Quotia**](https://quotia-nu.vercel.app): SaaS de cotizaciones para freelancers y pymes, con PDF al vuelo y cobros con Stripe. Next.js 16, TypeScript, Firestore.
+[**Quotia**](https://quotia-nu.vercel.app) ([código](https://github.com/desarrojoss/Quotia)): SaaS de cotizaciones para freelancers y pymes, con PDF al vuelo y cobros con Stripe. Next.js 16, TypeScript, Firestore.
 
-[**Ordenia**](https://ordenia-six.vercel.app): catálogo en línea que arma el pedido por WhatsApp, con panel de pedidos, variantes y stock transaccional. Next.js 16, TypeScript, Firestore.
+[**Ordenia**](https://ordenia-six.vercel.app) ([código](https://github.com/desarrojoss/Ordenia)): catálogo en línea que arma el pedido por WhatsApp, con panel de pedidos, variantes y stock transaccional. Next.js 16, TypeScript, Firestore.
 
-**Agendia:** reservas en línea para negocios con citas. Next.js 16 y Firebase.
+[**Agendia**](https://github.com/desarrojoss/Agendia): reservas en línea para negocios con citas. Next.js 16 y Firebase.
+
+[**Portafolio**](https://github.com/desarrojoss/Portafolio) ([ver sitio](https://portafolio-xk85.vercel.app)): mi portafolio personal. TypeScript.
+
+## Móvil y otros proyectos
+
+**Móvil:** [task-manager-flutter](https://github.com/josttin/task-manager-flutter), gestor de tareas en Flutter (Dart).
+
+**Web:** [Finanzas](https://github.com/josttin/Finanzas) (control de finanzas personales), [Vida_saludable](https://github.com/josttin/Vida_saludable) (control de alimentación) y [calorias-Dev](https://github.com/josttin/calorias-Dev), en TypeScript. También [Rutina](https://github.com/josttin/Rutina) y [portafolio-personal](https://github.com/josttin/portafolio-personal).
 
 ## En el trabajo
 
